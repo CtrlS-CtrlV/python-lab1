@@ -1,0 +1,37 @@
+# Лаб №1
+
+# Зав. 1
+a = float(input("введіть перше число: "))
+b = float(input("введіть друге число: "))
+c = float(input("введіть третє число: "))
+d = float(input("введіть четверте число: "))
+
+# Зав. 2
+add = a + b
+sub = a - b
+mul = a * b
+div = a / b
+power = a ** b
+int_div = a // b
+mod = a % b
+
+results = [add, sub, mul, div, power, int_div, mod]
+
+print("список результатів:", results)
+
+# Зав. 3
+print("Кількість елементів:", len(results))
+
+print("парні елементи:")
+for i in results:
+    if int(i) % 2 == 0:
+        print(i)
+
+# Зав. 4
+results[1], results[4] = results[4], results[1]
+
+print("Список після заміни 2 і 5 елементів:")
+print(results)
+
+# Зав. 5
+name = input("Балан А.")
